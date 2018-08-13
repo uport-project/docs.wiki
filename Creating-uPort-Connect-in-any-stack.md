@@ -1,7 +1,7 @@
 To create uport connect functionality in any stack, the following building blocks are needed:
 
 1. JWT library wrapped for DID functionality with support for EC DSA signatures on the secp256k1 curve. [Example JS implementation](https://github.com/uport-project/did-jwt)
-1. A way to resolve JWTS 
+1. A way to resolve DID JWTs 
    1. [android SDK resolver](https://github.com/uport-project/uport-android-sdk/tree/develop/did)
    1. [W3 DID Resolver spec](https://w3c-ccg.github.io/did-spec/#did-resolvers)
 1. A way to Sign JWT's using the secp256k1 curve. 
