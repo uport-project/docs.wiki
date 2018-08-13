@@ -8,9 +8,9 @@ To create uport connect functionality in any stack, the following building block
 1. Poll chasqui for updates
    1. dApp generates a random topic id randomIdDapp (ie: 1234-5678-9082)
    1. dApp presents the user a QR with callback: /message/{randomId}
-   1. dApp suscribe to topic randomId, waits for address field.
+   1. dApp subscribes to topic randomId, waits for address field.
    1. uPort Mobile app generates a random topic id (ie: 9923-1234-3234)
-   1. uPort Mobile app suscribe to topic randomIdMobile
+   1. uPort Mobile app subscribes to topic randomIdMobile
    1. uPort Mobile app scans URL from QR code
    1. uPort do a POST to the URL /message/{randomIdDapp} (callback scanned URL) with "address": "<address>" and "callback": "<randomIdMobile"> as body parameter
    1. dApp app gets the address and the callback for the mobile app, and deletes the topic from the messaging server with DELETE /topic/{randomId}
