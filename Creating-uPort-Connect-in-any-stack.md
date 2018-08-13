@@ -1,4 +1,4 @@
-To create uport connect functionality in any stack, the following building blocks are needed:
+To create uport connect functionality in any stack, you need the following building blocks:
 
 1. JWT library, wrapped for DID functionality with support for EC DSA signatures on the secp256k1 curve [Example JS implementation].(https://github.com/uport-project/did-jwt)
 1. A way to resolve DID JWTs 
